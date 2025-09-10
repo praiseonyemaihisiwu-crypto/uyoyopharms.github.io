@@ -1,0 +1,243 @@
+/* Contact page column card style */
+.contact-col {
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: center;
+    margin: 20px;
+    height: 400px;
+    padding: 30px 15px;
+    transition: box-shadow 0.2s;
+    /* No default background, so inline style works */
+}
+.contact-col:hover {
+    box-shadow: 0 4px 16px black;   
+}
+body{
+    margin: 0%;
+    font-style: cursive;
+}
+
+
+#list{
+    font-size:40px;
+}  
+
+
+/* WELCOME  */
+#Welcome{
+    background-color: rgb(75, 146, 162);
+    height: 400px;
+    margin-bottom: 20px;
+text-align: center;
+font-weight: bold;
+font-family: Ubuntu;
+color: white;
+}
+
+#Innovation{
+    text-decoration: underline;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+}
+
+#goal{
+    text-decoration: underline;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+}
+
+#Official{
+    font-size: 4.5rem;
+}
+.row{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Navogation-Bar */
+.navbar-brand{
+    font-family: Ubuntu;
+    font-weight: bold;
+}
+.nav-item{
+    padding: 0 18px;
+}
+.Brand-Image{
+    width:90px;
+    border-radius: 100%;
+}
+
+.Latest-news{
+    width: 200px;
+}
+/*About*/
+.Company{
+    text-align: center;
+    margin-top: 20px;
+}
+#Company{
+    text-decoration: underline;
+}
+.Milestones{
+    background-color: rgb(233, 238, 240);
+    margin-top: 100px;
+    padding: 20px;
+}
+#milestones{
+    text-align: center;
+    text-decoration: underline;
+}
+.Staff{
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px;
+}
+#Staff{
+    text-align: center;
+    text-decoration: underline;
+}
+.Goals{
+    background-color: rgb(75, 146, 162); 
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+#OurGoals{
+    text-decoration: underline;
+}
+.END{
+    background-color: rgb(42, 98, 134);
+    text-align: center;
+    margin:0%;
+    padding:20px;
+}
+#LOVE{
+    text-align: center;
+    margin-bottom: 100px;
+    color: rgb(51, 110, 138);
+    font-size: 100px;
+    font-style: italic;
+}
+/* Infobox */
+.Test{
+    display: inline-block;
+    margin-right: 100px;
+    height: 500px;
+    width: 500px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.Testimonials{
+    
+    display: inline-block; border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: center;
+    margin: 20px;
+    width:400px;
+    height: 500px;
+    padding: 30px 15px;
+    transition: box-shadow 0.2s;
+    margin-left: 200px;
+    transition: background-color 0.3s ease-in-out;
+}
+.Testimonials:hover{
+     box-shadow: 0 4px 16px black;
+     background-color:rgb(75, 146, 162) ;
+}
+.Testimonials-2{
+    display: inline-block; border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: center;
+    margin: 20px;
+    height: 500px;
+    width:400px;
+    padding: 30px 15px;
+    transition: box-shadow 0.2s;
+    margin-left: 200px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+.Testimonials-2:hover{
+ box-shadow: 0 4px 16px black;
+ background-color:rgb(25, 91, 106); ;
+}
+.Testimonials-final{
+    background-color: rgb(214, 236, 236);
+    padding: 20px;
+}
+
+/* Article */
+.Article{
+    margin-top: 100px;
+    text-align: center;
+}
+.Article-2{
+    margin-top: 100px;
+    padding: 20px;
+    text-align: center;
+    display: inline-block;
+    background-color: rgb(99, 146, 168); ;
+    margin: 20px;
+    border-radius: 16px;
+    transition: box-shadow 0.2s;
+    background-color: rgb(214, 236, 236);
+    transition: background-color 0.3s ease-in-out;
+}
+.Article-2:hover{
+    background-color: rgb(99, 146, 168);
+    box-shadow: 0 4px 16px black;
+}
+.Article-3{
+     padding: 20px;
+    text-align: center;
+    display: inline-block;
+    background-color: rgb(99, 146, 168);
+    margin: 0px;
+    margin-bottom: 100px;
+    border-radius: 16px;
+    transition: box-shadow 0.2s;
+    background-color: rgb(214, 236, 236);
+    transition: background-color 0.3s ease-in-out;
+}
+.Article-3:hover{
+background-color: rgb(53, 107, 132);
+box-shadow: 0 4px 16px ;
+}
+.Article-1{
+    margin: 0px;
+    padding: 20px;
+    text-align: center;
+    display: inline-block;
+    background-color: rgb(99, 146, 168);
+    border-radius: 16px;
+    transition: box-shadow 0.2s;
+    background-color: rgb(214, 236, 236);
+    transition: background-color 0.3s ease-in-out;
+}
+.Article-1:hover{
+    background-color: rgb(121, 147, 158);
+box-shadow: 0 4px 16px ;
+}
+#Recongnition{
+  text-decoration: underline;
+}
+#Deal{
+    text-decoration: underline;
+}
+#Birthday{
+    text-decoration: underline;
+    
+}
+/* FOOTER */
+.FOOTER{
+    background-color: rgb(75, 146, 162); ;
+    border-radius: 5px;
+    text-align: center;
+    height: 200px;
+    padding: 50px;
+    margin-top: 200px;
+    margin-bottom: 20px;
+    margin: 0px;
+}

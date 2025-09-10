@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Carousel</title>
+  <!-- Bootstrap CSS -->
+  <link href="css/bootstrap.css" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.0.0/css/all.min.css">
+    
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light " style="background-color:rgb(75, 146, 162);">
+    <a class="navbar-brand " href="#"></a>
+    <img class="Brand-Image" src="logo.jpg">
+     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+  <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+           <i class="fa-solid fa-home fa-2x"></i>
+            <a class="nav-link active " aria-current="" href="index.html"></i>Home</a>
+        </li>
+         <li class="nav-item">
+          <i class="fa-solid fa-comment-dots fa-2x"></i>
+            <a class="nav-link" href="About us.html"> About Us</a>
+        </li>
+                <li class="nav-item">
+                   <i class="fa-solid fa-industry fa-2x"></i>
+            <a class="nav-link" href="Our Factory.html"> Our Factory</a>
+        </li>
+        <li class="nav-item">
+          <i class="fa-solid fa-prescription-bottle-medical fa-2x"></i>
+            <a class="nav-link" href="product.html"> Our Products</a>
+        </li>
+        <li class="nav-item">
+          <i class="fa-solid fa-phone-volume fa-2x"></i>
+            <a class="nav-link" href="contact me.html">Contact Us</a>
+        </li>
+    </ul>
+
+ </div>
+ 
+</nav>
+<div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel" >
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="2000" data-pause="hover">
+      <img  src="pack of pills.jpg" class=" img-sm d-block w-100" alt="..." style="width: 800; height: 400;">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>One of our most widely used drugs</h5>
+        <p>Helping Patients struggling with weight gain issues</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000" data-pause="hover">
+      <img src="eyedrop.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Another of Our most accepted products in today markets</h5>
+        <p>Ideal for Patients with chronic eye diseases .</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000" data-pause="hover">
+      <img src="cup of drugs.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Finally, Our Most Successful product yet</h5>
+        <p>The Perfect drug for Patients dealing with diabetic and its related issues   </p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </bu  tton>
+</div>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
